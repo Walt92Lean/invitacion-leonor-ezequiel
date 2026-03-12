@@ -1,0 +1,23 @@
+@import "@fontsource/parisienne/400.css";
+@import "@fontsource/marcellus/400.css";
+@import "@fontsource/montserrat/500.css";
+@import "@fontsource/montserrat/600.css";
+
+:root{
+  --cream: #F7F2EA;
+  --sage: #98B1A7;
+  --sage-dark: #55735F;
+  --ink: #2A2622;
+  --muted: rgba(42,38,34,.75);
+
+  --script: "Parisienne", cursive;
+  --serif: "Marcellus", serif;
+  --sans: "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+  color-scheme: light;
+}
+
+*{ box-sizing:border-box; }
+html, body{ height:100%; margin:0; background: var(--cream); color: var(--ink); }
+a{ color: inherit; }
+img{ max-width: 100%; height: auto; display:block; }
